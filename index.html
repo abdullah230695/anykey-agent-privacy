@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AnyKey Agent privacy policy</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  /* Classic theme; themes.js overrides these with the chosen theme. */
+  --bg: #fbfaf8; --panel: #ffffff; --ink: #1d1c1a; --muted: #6f6b64; --line: #e6e2dc;
+  --accent: #b4532a; --accent-ink: #fff; --tool: #f3f0eb; --err: #b3261e; --danger: #b3261e; --ok: #2e7d4f;
+  --grad-a: #c8643a; --grad-b: #b4532a; --grad: linear-gradient(135deg, var(--grad-a), var(--grad-b));
+  --title-font: ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+  font: 15.5px/1.5 ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1a18; --panel: #242320; --ink: #ece9e4; --muted: #9a958d; --line: #37352f; --tool: #2c2a26; --accent: #e07a4f; --accent-ink: #1b1a18; --err: #f2867c; --ok: #7fc79a; --grad-a: #e8875a; --grad-b: #d96d40; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+/* Welcome page and privacy policy. Colors come from styles.css / themes.js. */
+body.welcome { min-height: 100vh; display: grid; place-items: start center; padding: 28px 20px; font-size: 14.5px; line-height: 1.55; }
+.welcome svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.card { width: 100%; max-width: 680px; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 24px 32px 26px; box-shadow: 0 10px 40px color-mix(in srgb, var(--ink) 7%, transparent); }
+.card.wide { max-width: 760px; }
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+.brand b { display: block; font: 600 16px/1.2 var(--title-font); }
+.brand span { color: var(--muted); font-size: 13px; }
+.welcome h1 { font: 600 22px/1.25 var(--title-font); letter-spacing: -.015em; margin: 0 0 8px; }
+.welcome h2 { font: 600 16px/1.3 var(--title-font); margin: 26px 0 6px; }
+.welcome p { margin: 0 0 12px; }
+.welcome ul, .welcome ol { padding-left: 20px; margin: 0 0 12px; }
+.welcome li { margin: 4px 0; }
+.welcome a { color: var(--accent); }
+.muted { color: var(--muted); }
+.small { font-size: 12.5px; }
+
+.steps { display: flex; gap: 6px; list-style: none; padding: 0 !important; margin: 0 0 18px !important; counter-reset: s; }
+.steps li { flex: 1; margin: 0; padding-top: 8px; border-top: 3px solid var(--line); color: var(--muted); font-size: 12px; font-weight: 600; counter-increment: s; }
+.steps li::before { content: counter(s) ". "; }
+.steps li.on, .steps li.done { border-top-color: var(--accent); }
+.steps li.on { color: var(--ink); }
+
+.facts { display: grid; gap: 8px; margin: 14px 0; }
+.fact { display: flex; gap: 12px; padding: 11px 14px; border-radius: 12px; background: var(--tool); }
+.fact svg { color: var(--accent); margin-top: 2px; }
+.fact b { display: block; margin-bottom: 2px; }
+.fact p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+
+.actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.actions button { padding: 8px 16px; border-radius: 10px; }
+.status { margin: 12px 0 0; padding: 9px 12px; border-radius: 10px; background: var(--tool); font-size: 13px; }
+.status.good { color: var(--ok); }
+.status.bad { color: var(--err); }
+
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+.tile { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); text-align: left; font-weight: 500; }
+.tile small { display: block; color: var(--muted); font-weight: 400; font-size: 11.5px; }
+.tile:hover { border-color: var(--muted); }
+.tile[aria-checked="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 6%, var(--panel)); box-shadow: 0 0 0 1px var(--accent); }
+.field { display: block; margin: 12px 0 0; }
+.field > span { display: block; font-weight: 600; font-size: 13px; margin-bottom: 5px; }
+.field small { font-weight: 400; color: var(--muted); margin-left: 6px; }
+.field input { width: 100%; box-sizing: border-box; background: var(--tool); border: 1px solid transparent; border-radius: 10px; padding: 9px 11px; color: var(--ink); font: inherit; }
+.field input:hover { border-color: var(--line); }
+
+.howto { padding-left: 22px !important; }
+.howto li { margin: 10px 0; }
+.kbd { font-size: 13px; }
+
+body.doc { font-size: 14px; }
+.doc code { font-size: 12.5px; background: var(--tool); padding: 1px 5px; border-radius: 5px; }
+@media (max-width: 520px) { .card { padding: 22px 18px; } .tiles { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body class="welcome doc">
+  <main class="card wide">
+    <h1>AnyKey Agent privacy policy</h1>
+    <p class="muted">Last updated: 9 December 2026. Applies to AnyKey Agent version 1.0.0 and later.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>AnyKey Agent has no servers of its own. The developer never receives your data, your API key or your chats.</li>
+      <li>When you give the agent a task, it sends what it needs for that task to the AI provider <em>you</em> chose in Settings, using <em>your</em> API key.</li>
+      <li>Everything else stays in your browser, and you can delete it at any time.</li>
+      <li>No analytics, no tracking, no ads, and no selling or sharing of data.</li>
+    </ul>
+
+    <h2>What is sent, and to whom</h2>
+    <p>Only while a task you started is running, the extension sends the following to the AI provider selected in Settings (Anthropic, OpenAI, Google Gemini, or the OpenAI-compatible service at the address you enter, such as OpenRouter, Groq or a server on your own computer):</p>
+    <ul>
+      <li>your messages, and files you attach to them;</li>
+      <li>the text and a list of buttons, links and fields of the web page the agent is working on, and of other pages it opens for the task;</li>
+      <li>screenshots of the visible part of that page, when the agent takes one;</li>
+      <li>the title and address of your open tabs, when the agent lists tabs;</li>
+      <li>the results of the agent's actions, and the conversation so far.</li>
+    </ul>
+    <p>Pages may contain personal information (for example an email you have open), and that information is sent if it is on the page the agent reads. The provider handles this data under its own terms and privacy policy, which you accepted when you created your API key. The extension sends it over HTTPS. Plain HTTP is allowed only for a service on your own computer or local network that you entered yourself, such as Ollama.</p>
+    <p>Sites on your <strong>Blocked sites</strong> list are never read or acted on, and their tab titles are hidden from the agent. The agent refuses to open them; if a link or redirect takes it to one, it stops working on that page.</p>
+    <p>Files are uploaded to a website only when the agent puts them into that site's upload field, and only after you click <em>Allow</em>.</p>
+
+    <h2>What is stored on your computer</h2>
+    <p>The following is kept in the extension's storage in your Chrome profile (<code>chrome.storage.local</code>). It is not synced and not sent anywhere:</p>
+    <ul>
+      <li>your settings, including your API keys;</li>
+      <li>chats, saved per website (up to the 20 most recent sites, until you delete them), so you can continue where you left off. A saved chat contains your messages, the agent's answers and steps, recent text it read from pages, text it typed into forms (passwords are replaced with dots) and the text of attached text files. Attached images and PDFs are not saved;</li>
+      <li>token counts per API key, so you can see your usage;</li>
+      <li>the list of models your provider offers, refreshed daily;</li>
+      <li>your appearance choices, and that you agreed to this policy.</li>
+    </ul>
+
+    <p>AnyKey doesn't run in Incognito windows.</p>
+
+    <h2>Notifications</h2>
+    <p>If you turn them on, Chrome shows a notification when a task finishes or needs your OK. They are shown on your computer only.</p>
+
+    <h2>Deleting your data</h2>
+    <ul>
+      <li><strong>New chat</strong> in the side panel deletes the saved chat for that site.</li>
+      <li><strong>Settings → Privacy → Delete all my data</strong> deletes everything the extension stored, including your API keys.</li>
+      <li>Removing the extension from Chrome also deletes everything it stored.</li>
+    </ul>
+    <p>Data you sent to an AI provider is kept by that provider under its own retention rules; contact the provider to delete it.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Read and change data on all websites</strong>: so the agent can read and act on the page you ask it to work on, and call the AI provider you chose. It does nothing on a page until you start a task.</li>
+      <li><strong>Tabs</strong>: to work in the tab where you opened the panel, open pages, switch between tabs and see their titles.</li>
+      <li><strong>Scripting</strong>: to run the extension's own page helper that reads the page and clicks or types.</li>
+      <li><strong>Side panel, Storage, Notifications</strong>: for the chat panel, saving your settings and chats, and optional notifications.</li>
+      <li><strong>Unlimited storage</strong>: so long saved chats aren't cut off by Chrome's default storage limit. They stay on your computer.</li>
+    </ul>
+
+    <h2>Limited Use</h2>
+    <p>AnyKey Agent's use of the information it handles complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Data is used only to carry out the tasks you give the agent. It is not sold, not used for advertising or credit decisions, not used to build profiles, and not read by any person at AnyKey.</p>
+
+    <h2>Children</h2>
+    <p>AnyKey Agent is not directed at children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version is published here with a new date. If the change affects what is sent and to whom, the extension asks you to agree again before the agent runs.</p>
+
+    <h2>Contact</h2>
+    <p id="contact">Questions about this policy: see the contact details on the extension's Chrome Web Store page.</p>
+  </main>
+</body>
+</html>
