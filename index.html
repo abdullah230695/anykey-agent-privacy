@@ -97,15 +97,24 @@ body.doc { font-size: 14px; }
       <li>the title and address of your open tabs, when the agent lists tabs;</li>
       <li>the results of the agent's actions, and the conversation so far.</li>
     </ul>
+    <p>Text, links and images you send from the right-click menu are part of your message, and are sent the same way when the task starts.</p>
+
     <p>Pages may contain personal information (for example an email you have open), and that information is sent if it is on the page the agent reads. The provider handles this data under its own terms and privacy policy, which you accepted when you created your API key. The extension sends it over HTTPS. Plain HTTP is allowed only for a service on your own computer or local network that you entered yourself, such as Ollama.</p>
     <p>Sites on your <strong>Blocked sites</strong> list are never read or acted on, and their tab titles are hidden from the agent. The agent refuses to open them; if a link or redirect takes it to one, it stops working on that page.</p>
     <p>Files are uploaded to a website only when the agent puts them into that site's upload field, and only after you click <em>Allow</em>.</p>
+
+    <h2>Read aloud</h2>
+    <p>Answers are read aloud only when you click <em>Listen</em>, or if you turn on automatic reading in Settings. By default a voice on your computer speaks them, and nothing is sent anywhere. If you choose one of Chrome's online voices in Settings (marked <em>online</em>), Chrome sends the text being read to Google to turn it into speech.</p>
+
+    <h2>Voice input</h2>
+    <p>Voice input is off until you click the mic button in the side panel and agree to turn it on. While the mic is on, Chrome's built-in speech recognition sends your voice to Google's speech service to turn it into text; the text goes into the message box, and nothing is sent to your AI provider until you send the message. Google handles that audio under its own privacy policy. The microphone stops when you click the mic again, send the message, or press Escape.</p>
 
     <h2>What is stored on your computer</h2>
     <p>The following is kept in the extension's storage in your Chrome profile (<code>chrome.storage.local</code>). It is not synced and not sent anywhere:</p>
     <ul>
       <li>your settings, including your API keys, and the keys, service addresses and model names you used before, so you can pick them again (remove any with <em>Forget</em> in Settings);</li>
-      <li>chats, saved per website (up to the 20 most recent sites, until you delete them), so you can continue where you left off. A saved chat contains your messages, the agent's answers and steps, recent text it read from pages, text it typed into forms (passwords are replaced with dots) and the text of attached text files. Attached images and PDFs are not saved. A chat in a tab that isn't a website, such as the New Tab page, is kept only in the browser's memory until you close that tab or the browser;</li>
+      <li>chats, saved per website (up to the 20 most recent sites), and earlier chats in History (up to 100: chats you replaced with New chat, chats of sites that dropped out of the 20 most recent, and chats of New Tab pages you closed), until you delete them, so you can continue where you left off. A saved chat contains your messages, the agent's answers and steps, recent text it read from pages, text it typed into forms (passwords are replaced with dots) and the text of attached text files. Attached images and PDFs are not saved. A chat in a tab that isn't a website, such as the New Tab page, is kept in the browser's memory while that tab is open, and moves to History when you close the tab;</li>
+      <li>your saved prompts, and your read-aloud choices (voice, speed, automatic reading);</li>
       <li>token counts per API key, so you can see your usage;</li>
       <li>the list of models your provider offers, refreshed daily;</li>
       <li>your appearance choices, and that you agreed to this policy.</li>
@@ -118,7 +127,7 @@ body.doc { font-size: 14px; }
 
     <h2>Deleting your data</h2>
     <ul>
-      <li><strong>New chat</strong> in the side panel deletes the saved chat for that site.</li>
+      <li><strong>History</strong> in the side panel deletes a single chat (the × next to it).</li>
       <li><strong>Settings → Privacy → Delete all my data</strong> deletes everything the extension stored, including your API keys.</li>
       <li>Removing the extension from Chrome also deletes everything it stored.</li>
     </ul>
@@ -130,7 +139,6 @@ body.doc { font-size: 14px; }
       <li><strong>Tabs</strong>: to work in the tab where you opened the panel, open pages, switch between tabs and see their titles.</li>
       <li><strong>Scripting</strong>: to run the extension's own page helper that reads the page and clicks or types.</li>
       <li><strong>Side panel, Storage, Notifications</strong>: for the chat panel, saving your settings and chats, and optional notifications.</li>
-      <li><strong>Downloads</strong>: to save files you ask the agent to make (for example a table as a CSV) into your Downloads folder, in a "Browser Agent" folder. They are made in your browser and saved only on your computer.</li>
       <li><strong>Unlimited storage</strong>: so long saved chats aren't cut off by Chrome's default storage limit. They stay on your computer.</li>
     </ul>
 
