@@ -98,6 +98,7 @@ body.doc { font-size: 14px; }
       <li>the title and address of your open tabs, when the agent lists tabs;</li>
       <li>the results of the agent's actions, and the conversation so far;</li>
       <li>your custom instructions from Settings: the ones for every chat, and the note for the site the agent is working on.</li>
+      <li>your saved details from <strong>Settings → My details</strong> (name, email, phone, company, address), only the ones the agent asks for and only after you click <em>Allow</em>; it asks every time, in every mode.</li>
     </ul>
     <p>Text, links and images you send from the right-click menu are part of your message, and are sent the same way when the task starts.</p>
 
@@ -115,14 +116,15 @@ body.doc { font-size: 14px; }
     <p>Voice input is off until you click the mic button in the side panel and agree to turn it on. While the mic is on, Chrome's built-in speech recognition sends your voice to Google's speech service to turn it into text; the text goes into the message box, and nothing is sent to your AI provider until you send the message. Google handles that audio under its own privacy policy. The microphone stops when you click the mic again, send the message, or press Escape.</p>
 
     <h2>Sync across your computers</h2>
-    <p>Sync is off until you turn it on in <strong>Settings → Privacy</strong>. When it's on, Chrome stores a copy of your agent settings, blocked sites, saved prompts, custom instructions, read-aloud choices (not the voice) and appearance in your Google account through Chrome sync (<code>chrome.storage.sync</code>), so your other computers get them. Google handles it under its own privacy policy. It only leaves your computer if Chrome sync is turned on for your profile. API keys, the AI provider and model set-up, chats, history and usage are never synced. Turning sync off stops it; <em>Delete all my data</em> also deletes the synced copy.</p>
+    <p>Sync is off until you turn it on in <strong>Settings → Privacy</strong>. When it's on, Chrome stores a copy of your agent settings, blocked sites, saved prompts, custom instructions, right-click menu items, read-aloud choices (not the voice) and appearance in your Google account through Chrome sync (<code>chrome.storage.sync</code>), so your other computers get them. Google handles it under its own privacy policy. It only leaves your computer if Chrome sync is turned on for your profile. API keys, the AI provider and model set-up, chats, history and usage are never synced. Turning sync off stops it; <em>Delete all my data</em> also deletes the synced copy.</p>
 
     <h2>What is stored on your computer</h2>
     <p>The following is kept in the extension's storage in your Chrome profile (<code>chrome.storage.local</code>). It is not sent anywhere, and only synced as described above if you turn sync on:</p>
     <ul>
       <li>your settings, including your API keys, and the keys, service addresses and model names you used before, so you can pick them again (remove any with <em>Forget</em> in Settings);</li>
       <li>chats, saved per website (up to the 20 most recent sites), and earlier chats in History (up to 100: chats you replaced with New chat, chats of sites that dropped out of the 20 most recent, and chats of New Tab pages you closed), until you delete them, so you can continue where you left off. A saved chat contains your messages, the agent's answers and steps, recent text it read from pages, text it typed into forms (passwords are replaced with dots) and the text of attached text files. Attached images and PDFs are not saved. A chat in a tab that isn't a website, such as the New Tab page, is kept in the browser's memory while that tab is open, and moves to History when you close the tab;</li>
-      <li>your saved prompts, custom instructions, and read-aloud choices (voice, speed, automatic reading);</li>
+      <li>your saved prompts, custom instructions, right-click menu items, and read-aloud choices (voice, speed, automatic reading);</li>
+      <li>your details for forms, if you save any in My details (never synced);</li>
       <li>token counts per API key, so you can see your usage;</li>
       <li>the list of models your provider offers, refreshed daily;</li>
       <li>your appearance and language choices, and that you agreed to this policy.</li>
