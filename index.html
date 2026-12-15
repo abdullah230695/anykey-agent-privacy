@@ -78,7 +78,7 @@ body.doc { font-size: 14px; }
 <body class="welcome doc">
   <main class="card wide">
     <h1>Browser Agent privacy policy</h1>
-    <p class="muted">Last updated: 14 December 2026. Applies to Browser Agent version 1.0.0 and later.</p>
+    <p class="muted">Last updated: 15 December 2026. Applies to Browser Agent version 1.0.0 and later.</p>
 
     <h2>The short version</h2>
     <ul>
@@ -103,9 +103,21 @@ body.doc { font-size: 14px; }
     <p>Text, links and images you send from the right-click menu are part of your message, and are sent the same way when the task starts. A menu item set to suggest or replace text in a text box sends the selected text, with the item's instruction, to your AI provider when you click it (and again when you click a Rephrase button); the answer is shown on the page and put into the text box only as you choose.</p>
     <p>The <em>Quick bar</em> (on unless you turn it off in Settings → Right-click menu) is a small script on web pages, except your Blocked sites. It only notices when you select text in a text box or other editable field, to show its Fix, Rephrase and Translate buttons. It reads nothing else, keeps nothing, and sends nothing until you click a button: then the selected text goes to your AI provider, as with the right-click menu.</p>
 
+    <p><em>Compare tabs</em> sends the main text of the tabs you tick (up to 5, never Blocked sites) to your AI provider as attachments to your message, only when you click <em>Compare</em>. <em>Explain this field</em> sends the field's label, kind, hints and choices, never what is typed in it. <em>Is this page safe?</em> lets the agent read the page as for any task; <em>Is this link safe?</em> sends only the link's address, without opening it.</p>
+    <p><em>Voice reply</em> (right-click in a text box) uses voice input in the side panel (see Voice input below); when you press Send, what you said goes to your AI provider to be tidied up, and the result is shown next to the text box. It goes into the text box only when you click <em>Insert</em>.</p>
+
     <p>Pages may contain personal information (for example an email you have open), and that information is sent if it is on the page the agent reads. The provider handles this data under its own terms and privacy policy, which you accepted when you created your API key. The extension sends it over HTTPS. Plain HTTP is allowed only for a service on your own computer or local network that you entered yourself, such as Ollama.</p>
     <p>Sites on your <strong>Blocked sites</strong> list are never read or acted on, and their tab titles are hidden from the agent. The agent refuses to open them; if a link or redirect takes it to one, it stops working on that page.</p>
     <p>Files are uploaded to a website only when the agent puts them into that site's upload field, and only after you click <em>Allow</em>.</p>
+
+    <h2>Page tools</h2>
+    <p>Settings → Page tools has four helpers. They don't use AI, never run on your Blocked sites or in Incognito windows, and each has its own switch:</p>
+    <ul>
+      <li><strong>Text snippets</strong> (on): when you type one of your keywords in a text box, it's replaced with the snippet's text. The script only compares what you just typed with your keywords; it keeps nothing and never looks at password fields.</li>
+      <li><strong>Link preview</strong> (on): only while you hold Alt over a link, the extension loads that page (without your cookies, as opening it in a private window would) to show its title, description and picture. The site sees an ordinary visit from your computer. Nothing is kept beyond the running browser session.</li>
+      <li><strong>Form memory</strong> (off until you turn it on): keeps what you type in text boxes on your computer for a day (30 minutes after you send the form), so you can put it back if a page loses it. Password fields and fields that look like card numbers, codes, PINs, account or ID numbers are never kept. <em>Forget it</em> on the offer deletes one; turning the switch off deletes everything kept.</li>
+      <li><strong>Clipboard history</strong> (off until you turn it on): keeps the last 50 texts you copy or cut on web pages (pinned ones stay longer), with the page's address and title, on your computer. Nothing copied from password fields is kept. <em>Clear</em> in Settings deletes it. An item goes to your AI provider only when you click Table, Summarize, Translate or Ask on it.</li>
+    </ul>
 
     <h2>Recording your steps</h2>
     <p>When you click the record button, Browser Agent notes what you do in that tab (what you click, what you type and choose, and the pages you go to) until you stop. Passwords and fields that look like codes or card numbers are never recorded, only that you filled one in. The steps stay in the side panel; if you name them, they're kept as a saved prompt on your computer. They're sent to your AI provider only when you use that prompt.</p>
@@ -117,14 +129,15 @@ body.doc { font-size: 14px; }
     <p>Voice input is off until you click the mic button in the side panel and agree to turn it on. While the mic is on, Chrome's built-in speech recognition sends your voice to Google's speech service to turn it into text; the text goes into the message box, and nothing is sent to your AI provider until you send the message. Google handles that audio under its own privacy policy. The microphone stops when you click the mic again, send the message, or press Escape.</p>
 
     <h2>Sync across your computers</h2>
-    <p>Sync is off until you turn it on in <strong>Settings → Privacy</strong>. When it's on, Chrome stores a copy of your agent settings, blocked sites, saved prompts, custom instructions, right-click menu items, read-aloud choices (not the voice) and appearance in your Google account through Chrome sync (<code>chrome.storage.sync</code>), so your other computers get them. Google handles it under its own privacy policy. It only leaves your computer if Chrome sync is turned on for your profile. API keys, the AI provider and model set-up, chats, history and usage are never synced. Turning sync off stops it; <em>Delete all my data</em> also deletes the synced copy.</p>
+    <p>Sync is off until you turn it on in <strong>Settings → Privacy</strong>. When it's on, Chrome stores a copy of your agent settings, blocked sites, saved prompts, custom instructions, right-click menu items, text snippets, page tool switches, read-aloud choices (not the voice) and appearance in your Google account through Chrome sync (<code>chrome.storage.sync</code>), so your other computers get them. Google handles it under its own privacy policy. It only leaves your computer if Chrome sync is turned on for your profile. API keys, the AI provider and model set-up, chats, history and usage are never synced. Turning sync off stops it; <em>Delete all my data</em> also deletes the synced copy.</p>
 
     <h2>What is stored on your computer</h2>
     <p>The following is kept in the extension's storage in your Chrome profile (<code>chrome.storage.local</code>). It is not sent anywhere, and only synced as described above if you turn sync on:</p>
     <ul>
       <li>your settings, including your API keys, and the keys, service addresses and model names you used before, so you can pick them again (remove any with <em>Forget</em> in Settings);</li>
       <li>chats, saved per website (up to the 20 most recent sites), and earlier chats in History (up to 100: chats you replaced with New chat, chats of sites that dropped out of the 20 most recent, and chats of New Tab pages you closed), until you delete them, so you can continue where you left off. A saved chat contains your messages, the agent's answers and steps, recent text it read from pages, text it typed into forms (passwords are replaced with dots) and the text of attached text files. Attached images and PDFs are not saved. A chat in a tab that isn't a website, such as the New Tab page, is kept in the browser's memory while that tab is open, and moves to History when you close the tab;</li>
-      <li>your saved prompts, custom instructions, right-click menu items, and read-aloud choices (voice, speed, automatic reading);</li>
+      <li>your saved prompts, custom instructions, right-click menu items, text snippets, and read-aloud choices (voice, speed, automatic reading);</li>
+      <li>if you turn them on, Form memory (for a day) and Clipboard history (the last 50), described under Page tools;</li>
       <li>your details for forms, if you save any in My details (never synced);</li>
       <li>token counts per API key, so you can see your usage;</li>
       <li>the list of models your provider offers, refreshed daily;</li>
@@ -148,7 +161,7 @@ body.doc { font-size: 14px; }
     <ul>
       <li><strong>Read and change data on all websites</strong>: so the agent can read and act on the page you ask it to work on, and call the AI provider you chose. It does nothing on a page until you start a task.</li>
       <li><strong>Tabs</strong>: to work in the tab where you opened the panel, open pages, switch between tabs and see their titles.</li>
-      <li><strong>Scripting</strong>: to run the extension's own page helper that reads the page and clicks or types.</li>
+      <li><strong>Scripting</strong>: to run the extension's own page helper that reads the page and clicks or types, and the Quick bar and Page tools scripts while they're on.</li>
       <li><strong>Side panel, Storage, Notifications</strong>: for the chat panel, saving your settings and chats, and optional notifications.</li>
       <li><strong>Modify network requests (declarativeNetRequest)</strong>: only so AI apps on your own computer, such as Ollama, accept the extension's requests: it removes one header (Origin) from the extension's own requests to localhost. It doesn't touch, block or read the requests web pages make.</li>
       <li><strong>Downloads</strong>: to save files you ask the agent to make (for example a table as a CSV) into your Downloads folder, in a "Browser Agent" folder. They are made in your browser and saved only on your computer.</li>
