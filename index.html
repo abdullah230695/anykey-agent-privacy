@@ -78,7 +78,7 @@ body.doc { font-size: 14px; }
 <body class="welcome doc">
   <main class="card wide">
     <h1>Browser Agent privacy policy</h1>
-    <p class="muted">Last updated: 15 December 2026. Applies to Browser Agent version 1.0.0 and later.</p>
+    <p class="muted">Last updated: 16 December 2026. Applies to Browser Agent version 1.0.0 and later.</p>
 
     <h2>The short version</h2>
     <ul>
@@ -123,16 +123,16 @@ body.doc { font-size: 14px; }
     <p>When you click the record button, Browser Agent notes what you do in that tab (what you click, what you type and choose, and the pages you go to) until you stop. Passwords and fields that look like codes or card numbers are never recorded, only that you filled one in. The steps stay in the side panel; if you name them, they're kept as a saved prompt on your computer. They're sent to your AI provider only when you use that prompt.</p>
 
     <h2>Read aloud</h2>
-    <p>Answers are read aloud only when you click <em>Listen</em>, or if you turn on automatic reading in Settings. A web page is read aloud only when you click <em>Read this page aloud</em> (or pick it in the right-click menu): its text is taken from the page in your browser and is not sent to your AI provider. By default a voice on your computer speaks, and nothing is sent anywhere. If you choose one of Chrome's online voices in Settings (marked <em>online</em>), or turn on <em>Online voices</em> for languages your computer has no voice for, Chrome sends the text being read, whether an answer or a page, to Google to turn it into speech.</p>
+    <p>Answers are read aloud only when you click <em>Listen</em>, or if you turn on automatic reading in Settings. A web page is read aloud only when you click <em>Read this page aloud</em> (or pick it in the right-click menu): its text is taken from the page in your browser and is not sent to your AI provider. By default a voice on your computer speaks, and nothing is sent anywhere. If you choose one of your browser's online voices in Settings (marked <em>online</em>), or turn on <em>Online voices</em> for languages your computer has no voice for, your browser sends the text being read, whether an answer or a page, to its maker's speech service to turn it into speech (Microsoft's in Microsoft Edge, Google's in Google Chrome).</p>
 
     <h2>Voice input</h2>
-    <p>Voice input is off until you click the mic button in the side panel and agree to turn it on. While the mic is on, Chrome's built-in speech recognition sends your voice to Google's speech service to turn it into text; the text goes into the message box, and nothing is sent to your AI provider until you send the message. Google handles that audio under its own privacy policy. The microphone stops when you click the mic again, send the message, or press Escape.</p>
+    <p>Voice input is off until you click the mic button in the side panel and agree to turn it on. While the mic is on, your browser's built-in speech recognition sends your voice to its maker's speech service (Microsoft's in Microsoft Edge, Google's in Google Chrome) to turn it into text; the text goes into the message box, and nothing is sent to your AI provider until you send the message. That company handles the audio under its own privacy policy. The microphone stops when you click the mic again, send the message, or press Escape.</p>
 
     <h2>Sync across your computers</h2>
-    <p>Sync is off until you turn it on in <strong>Settings → Privacy</strong>. When it's on, Chrome stores a copy of your agent settings, blocked sites, saved prompts, custom instructions, right-click menu items, text snippets, page tool switches, read-aloud choices (not the voice) and appearance in your Google account through Chrome sync (<code>chrome.storage.sync</code>), so your other computers get them. Google handles it under its own privacy policy. It only leaves your computer if Chrome sync is turned on for your profile. API keys, the AI provider and model set-up, chats, history and usage are never synced. Turning sync off stops it; <em>Delete all my data</em> also deletes the synced copy.</p>
+    <p>Sync is off until you turn it on in <strong>Settings → Privacy</strong>. When it's on, your browser stores a copy of your agent settings, blocked sites, saved prompts, custom instructions, right-click menu items, text snippets, page tool switches, read-aloud choices (not the voice) and appearance in the account you're signed in to the browser with (your Microsoft account in Microsoft Edge, your Google account in Google Chrome) through the browser's sync (<code>chrome.storage.sync</code>), so your other computers get them. That company handles it under its own privacy policy. It only leaves your computer if sync is turned on in your browser profile. API keys, the AI provider and model set-up, chats, history and usage are never synced. Turning sync off stops it; <em>Delete all my data</em> also deletes the synced copy.</p>
 
     <h2>What is stored on your computer</h2>
-    <p>The following is kept in the extension's storage in your Chrome profile (<code>chrome.storage.local</code>). It is not sent anywhere, and only synced as described above if you turn sync on:</p>
+    <p>The following is kept in the extension's storage in your browser profile (<code>chrome.storage.local</code>). It is not sent anywhere, and only synced as described above if you turn sync on:</p>
     <ul>
       <li>your settings, including your API keys, and the keys, service addresses and model names you used before, so you can pick them again (remove any with <em>Forget</em> in Settings);</li>
       <li>chats, saved per website (up to the 20 most recent sites), and earlier chats in History (up to 100: chats you replaced with New chat, chats of sites that dropped out of the 20 most recent, and chats of New Tab pages you closed), until you delete them, so you can continue where you left off. A saved chat contains your messages, the agent's answers and steps, recent text it read from pages, text it typed into forms (passwords are replaced with dots) and the text of attached text files. Attached images and PDFs are not saved. A chat in a tab that isn't a website, such as the New Tab page, is kept in the browser's memory while that tab is open, and moves to History when you close the tab;</li>
@@ -147,13 +147,13 @@ body.doc { font-size: 14px; }
     <p>Browser Agent doesn't run in Incognito windows.</p>
 
     <h2>Notifications</h2>
-    <p>If you turn them on, Chrome shows a notification when a task finishes or needs your OK. They are shown on your computer only.</p>
+    <p>If you turn them on, your browser shows a notification when a task finishes or needs your OK. They are shown on your computer only.</p>
 
     <h2>Deleting your data</h2>
     <ul>
       <li><strong>History</strong> in the side panel deletes a single chat (the × next to it).</li>
       <li><strong>Settings → Privacy → Delete all my data</strong> deletes everything the extension stored, including your API keys and the synced copy.</li>
-      <li>Removing the extension from Chrome also deletes everything it stored.</li>
+      <li>Removing the extension from your browser also deletes everything it stored.</li>
     </ul>
     <p>Data you sent to an AI provider is kept by that provider under its own retention rules; contact the provider to delete it.</p>
 
@@ -165,11 +165,11 @@ body.doc { font-size: 14px; }
       <li><strong>Side panel, Storage, Notifications</strong>: for the chat panel, saving your settings and chats, and optional notifications.</li>
       <li><strong>Modify network requests (declarativeNetRequest)</strong>: only so AI apps on your own computer, such as Ollama, accept the extension's requests: it removes one header (Origin) from the extension's own requests to localhost. It doesn't touch, block or read the requests web pages make.</li>
       <li><strong>Downloads</strong>: to save files you ask the agent to make (for example a table as a CSV) into your Downloads folder, in a "Browser Agent" folder. They are made in your browser and saved only on your computer.</li>
-      <li><strong>Unlimited storage</strong>: so long saved chats aren't cut off by Chrome's default storage limit. They stay on your computer.</li>
+      <li><strong>Unlimited storage</strong>: so long saved chats aren't cut off by the browser's default storage limit. They stay on your computer.</li>
     </ul>
 
     <h2>Limited Use</h2>
-    <p>Browser Agent's use of the information it handles complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Data is used only to carry out the tasks you give the agent. It is not sold, not used for advertising or credit decisions, not used to build profiles, and not read by any person at Browser Agent.</p>
+    <p>Browser Agent's use of the information it handles complies with the user data policies of the stores it's published in: the <a href="https://learn.microsoft.com/en-us/legal/microsoft-edge/extensions/developer-policies">Microsoft Edge Add-ons developer policies</a> and the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including its Limited Use requirements. Data is used only to carry out the tasks you give the agent. It is not sold, not used for advertising or credit decisions, not used to build profiles, and not read by any person at Browser Agent.</p>
 
     <h2>Children</h2>
     <p>Browser Agent is not directed at children under 13.</p>
@@ -178,7 +178,7 @@ body.doc { font-size: 14px; }
     <p>If this policy changes, the new version is published here with a new date. If the change affects what is sent and to whom, the extension asks you to agree again before the agent runs.</p>
 
     <h2>Contact</h2>
-    <p id="contact">Questions about this policy: see the contact details on the extension's Chrome Web Store page.</p>
+    <p id="contact">Questions about this policy: see the contact details on the extension's page in the store you installed it from (Microsoft Edge Add-ons or the Chrome Web Store).</p>
   </main>
 </body>
 </html>
