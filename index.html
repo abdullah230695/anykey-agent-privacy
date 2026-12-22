@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Browser Agent privacy policy</title>
+  <title>Skydive Agent privacy policy</title>
   <style>
 :root {
   color-scheme: light dark;
@@ -77,12 +77,12 @@ body.doc { font-size: 14px; }
 </head>
 <body class="welcome doc">
   <main class="card wide">
-    <h1>Browser Agent privacy policy</h1>
-    <p class="muted">Last updated: 22 December 2026. Applies to Browser Agent version 1.0.0 and later.</p>
+    <h1>Skydive Agent privacy policy</h1>
+    <p class="muted">Last updated: 22 December 2026. Applies to Skydive Agent version 1.0.0 and later, including versions published under its earlier name, Browser Agent.</p>
 
     <h2>The short version</h2>
     <ul>
-      <li>Browser Agent has no servers of its own. The developer never receives your data, your API key or your chats.</li>
+      <li>Skydive Agent has no servers of its own. The developer never receives your data, your API key or your chats.</li>
       <li>When you give the agent a task, it sends what it needs for that task to the AI provider <em>you</em> chose in Settings, using <em>your</em> API key. If you turn on AI autocomplete, what you type in text boxes on websites goes there too.</li>
       <li>Everything else stays in your browser, and you can delete it at any time.</li>
       <li>No analytics, no tracking, no ads, and no selling or sharing of data.</li>
@@ -121,13 +121,14 @@ body.doc { font-size: 14px; }
     </ul>
 
     <h2>Recording your steps</h2>
-    <p>When you click the record button, Browser Agent notes what you do in that tab (what you click, what you type and choose, and the pages you go to) until you stop. Passwords and fields that look like codes or card numbers are never recorded, only that you filled one in. The steps stay in the side panel; if you name them, they're kept as a saved prompt on your computer. They're sent to your AI provider only when you use that prompt.</p>
+    <p>When you click the record button, Skydive Agent notes what you do in that tab (what you click, what you type and choose, and the pages you go to) until you stop. Passwords and fields that look like codes or card numbers are never recorded, only that you filled one in. The steps stay in the side panel; if you name them, they're kept as a saved prompt on your computer. They're sent to your AI provider only when you use that prompt.</p>
 
     <h2>Read aloud</h2>
-    <p>Answers are read aloud only when you click <em>Listen</em>, or if you turn on automatic reading in Settings. A web page is read aloud only when you click <em>Read this page aloud</em> (or pick it in the right-click menu): its text is taken from the page in your browser and is not sent to your AI provider. By default a voice on your computer speaks, and nothing is sent anywhere. If you choose one of your browser's online voices in Settings (marked <em>online</em>), or turn on <em>Online voices</em> for languages your computer has no voice for, your browser sends the text being read, whether an answer or a page, to its maker's speech service to turn it into speech (Microsoft's in Microsoft Edge, Google's in Google Chrome).</p>
+    <p>Answers are read aloud only when you click <em>Listen</em>, if you turn on automatic reading in Settings, or during Live chat. A web page is read aloud only when you click <em>Read this page aloud</em> (or pick it in the right-click menu): its text is taken from the page in your browser and is not sent to your AI provider. By default a voice on your computer speaks, and nothing is sent anywhere. If you choose one of your browser's online voices in Settings (marked <em>online</em>), or turn on <em>Online voices</em> for languages your computer has no voice for, your browser sends the text being read, whether an answer or a page, to its maker's speech service to turn it into speech (Microsoft's in Microsoft Edge, Google's in Google Chrome).</p>
 
     <h2>Voice input</h2>
     <p>Voice input is off until you click the mic button in the side panel and agree to turn it on. While the mic is on, your browser's built-in speech recognition sends your voice to its maker's speech service (Microsoft's in Microsoft Edge, Google's in Google Chrome) to turn it into text; the text goes into the message box, and nothing is sent to your AI provider until you send the message. That company handles the audio under its own privacy policy. The microphone stops when you click the mic again, send the message, or press Escape.</p>
+    <p><em>Live chat</em> also uses voice input. It's off until you click its button in the side panel and agree to turn it on. While it's on, the microphone stays on, so your browser sends everything the microphone hears to that same speech service, and each thing you say is sent to your AI provider after a short pause, without pressing Send, together with other words the speech service thinks it may have been. Answers are read aloud as described under Read aloud. The microphone turns off when you switch it off, end Live chat, close the side panel or go to another tab, while an answer is being read, and after two quiet minutes with no task running. Skydive Agent doesn't record or keep the sound; what you said is kept as text in the chat, like a typed message. The mic check in Settings listens for 6 seconds when you click it, sends that sound to the same speech service, and keeps nothing.</p>
 
     <h2>Sync across your computers</h2>
     <p>Sync is off until you turn it on in <strong>Settings → Privacy</strong>. When it's on, your browser stores a copy of your agent settings, blocked sites, saved prompts, custom instructions, right-click menu items, text snippets, page tool switches, read-aloud choices (not the voice) and appearance in the account you're signed in to the browser with (your Microsoft account in Microsoft Edge, your Google account in Google Chrome) through the browser's sync (<code>chrome.storage.sync</code>), so your other computers get them. That company handles it under its own privacy policy. It only leaves your computer if sync is turned on in your browser profile. API keys, the AI provider and model set-up, chats, history and usage are never synced. Turning sync off stops it; <em>Delete all my data</em> also deletes the synced copy.</p>
@@ -145,7 +146,7 @@ body.doc { font-size: 14px; }
       <li>your appearance choices, and that you agreed to this policy.</li>
     </ul>
 
-    <p>Browser Agent doesn't run in Incognito windows.</p>
+    <p>Skydive Agent doesn't run in Incognito windows.</p>
 
     <h2>Notifications</h2>
     <p>If you turn them on, your browser shows a notification when a task finishes or needs your OK. They are shown on your computer only.</p>
@@ -165,15 +166,15 @@ body.doc { font-size: 14px; }
       <li><strong>Scripting</strong>: to run the extension's own page helper that reads the page and clicks or types, and the Quick bar and Page tools scripts while they're on.</li>
       <li><strong>Side panel, Storage, Notifications</strong>: for the chat panel, saving your settings and chats, and optional notifications.</li>
       <li><strong>Modify network requests (declarativeNetRequest)</strong>: only so AI apps on your own computer, such as Ollama, accept the extension's requests: it removes one header (Origin) from the extension's own requests to localhost. It doesn't touch, block or read the requests web pages make.</li>
-      <li><strong>Downloads</strong>: to save files you ask the agent to make (for example a table as a CSV) into your Downloads folder, in a "Browser Agent" folder. They are made in your browser and saved only on your computer.</li>
+      <li><strong>Downloads</strong>: to save files you ask the agent to make (for example a table as a CSV) into your Downloads folder, in a "Skydive Agent" folder. They are made in your browser and saved only on your computer.</li>
       <li><strong>Unlimited storage</strong>: so long saved chats aren't cut off by the browser's default storage limit. They stay on your computer.</li>
     </ul>
 
     <h2>Limited Use</h2>
-    <p>Browser Agent's use of the information it handles complies with the user data policies of the stores it's published in: the <a href="https://learn.microsoft.com/en-us/legal/microsoft-edge/extensions/developer-policies">Microsoft Edge Add-ons developer policies</a> and the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including its Limited Use requirements. Data is used only to carry out the tasks you give the agent. It is not sold, not used for advertising or credit decisions, not used to build profiles, and not read by any person at Browser Agent.</p>
+    <p>Skydive Agent's use of the information it handles complies with the user data policies of the stores it's published in: the <a href="https://learn.microsoft.com/en-us/legal/microsoft-edge/extensions/developer-policies">Microsoft Edge Add-ons developer policies</a> and the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including its Limited Use requirements. Data is used only to carry out the tasks you give the agent. It is not sold, not used for advertising or credit decisions, not used to build profiles, and not read by any person at Skydive Agent.</p>
 
     <h2>Children</h2>
-    <p>Browser Agent is not directed at children under 13.</p>
+    <p>Skydive Agent is not directed at children under 13.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version is published here with a new date. If the change affects what is sent and to whom, the extension asks you to agree again before the agent runs.</p>
