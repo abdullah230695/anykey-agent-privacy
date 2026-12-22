@@ -78,12 +78,12 @@ body.doc { font-size: 14px; }
 <body class="welcome doc">
   <main class="card wide">
     <h1>Browser Agent privacy policy</h1>
-    <p class="muted">Last updated: 16 December 2026. Applies to Browser Agent version 1.0.0 and later.</p>
+    <p class="muted">Last updated: 22 December 2026. Applies to Browser Agent version 1.0.0 and later.</p>
 
     <h2>The short version</h2>
     <ul>
       <li>Browser Agent has no servers of its own. The developer never receives your data, your API key or your chats.</li>
-      <li>When you give the agent a task, it sends what it needs for that task to the AI provider <em>you</em> chose in Settings, using <em>your</em> API key.</li>
+      <li>When you give the agent a task, it sends what it needs for that task to the AI provider <em>you</em> chose in Settings, using <em>your</em> API key. If you turn on AI autocomplete, what you type in text boxes on websites goes there too.</li>
       <li>Everything else stays in your browser, and you can delete it at any time.</li>
       <li>No analytics, no tracking, no ads, and no selling or sharing of data.</li>
     </ul>
@@ -104,6 +104,7 @@ body.doc { font-size: 14px; }
     <p>The <em>Quick bar</em> (on unless you turn it off in Settings → Right-click menu) is a small script on web pages, except your Blocked sites. It only notices when you select text in a text box or other editable field, to show its Fix and Rephrase buttons. It reads nothing else, keeps nothing, and sends nothing until you click a button: then the selected text goes to your AI provider, as with the right-click menu.</p>
 
     <p><em>Compare tabs</em> sends the main text of the tabs you tick (up to 5, never Blocked sites) to your AI provider as attachments to your message, only when you click <em>Compare</em>. <em>Explain this field</em> sends the field's label, kind, hints and choices, never what is typed in it. <em>Is this page safe?</em> lets the agent read the page as for any task; <em>Is this link safe?</em> sends only the link's address, without opening it.</p>
+    <p><em>AI autocomplete</em> (off until you turn it on in Settings → Page tools) is part of the Page tools script. While it's on, when you pause typing in a text box on a website (not your Blocked sites, not Incognito windows), the text before your cursor in that box (up to 2,000 characters), the website's address and the box's label go to your AI provider with your API key, to suggest how the text goes on. Password fields and fields that look like card numbers, codes, PINs, account or ID numbers are never sent. The same happens in the side panel's own message box: what you've typed there goes to your AI provider for a suggestion before you send it. The suggestion is shown in grey and goes into the box only when you press Tab. Nothing is kept. Turn the switch off to stop it.</p>
     <p><em>Voice reply</em> (right-click in a text box) uses voice input in the side panel (see Voice input below); when you press Send, what you said goes to your AI provider to be tidied up, and the result is shown next to the text box. It goes into the text box only when you click <em>Insert</em>.</p>
 
     <p>Pages may contain personal information (for example an email you have open), and that information is sent if it is on the page the agent reads. The provider handles this data under its own terms and privacy policy, which you accepted when you created your API key. The extension sends it over HTTPS. Plain HTTP is allowed only for a service on your own computer or local network that you entered yourself, such as Ollama.</p>
@@ -111,7 +112,7 @@ body.doc { font-size: 14px; }
     <p>Files are uploaded to a website only when the agent puts them into that site's upload field, and only after you click <em>Allow</em>.</p>
 
     <h2>Page tools</h2>
-    <p>Settings → Page tools has four helpers. They don't use AI, never run on your Blocked sites or in Incognito windows, and each has its own switch:</p>
+    <p>Settings → Page tools has five helpers. They never run on your Blocked sites or in Incognito windows, and each has its own switch. AI autocomplete, described above, is the only one that uses AI; these four don't:</p>
     <ul>
       <li><strong>Text snippets</strong> (on): when you type one of your keywords in a text box, it's replaced with the snippet's text. The script only compares what you just typed with your keywords; it keeps nothing and never looks at password fields.</li>
       <li><strong>Link preview</strong> (on): only while you hold Alt over a link, the extension loads that page (without your cookies, as opening it in a private window would) to show its title, description and picture. The site sees an ordinary visit from your computer. Nothing is kept beyond the running browser session.</li>
