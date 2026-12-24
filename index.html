@@ -78,7 +78,7 @@ body.doc { font-size: 14px; }
 <body class="welcome doc">
   <main class="card wide">
     <h1>Skydive Agent privacy policy</h1>
-    <p class="muted">Last updated: 22 December 2026. Applies to Skydive Agent version 1.0.0 and later, including versions published under its earlier name, Browser Agent.</p>
+    <p class="muted">Last updated: 24 December 2026. Applies to Skydive Agent version 1.0.0 and later, including versions published under its earlier name, Browser Agent.</p>
 
     <h2>The short version</h2>
     <ul>
@@ -154,7 +154,7 @@ body.doc { font-size: 14px; }
     <p>Skydive Agent doesn't run in Incognito windows.</p>
 
     <h2>Notifications</h2>
-    <p>If you turn them on, your browser shows a notification when a task finishes or needs your OK. They are shown on your computer only.</p>
+    <p>If you turn them on, your browser shows a notification when a task finishes or needs your OK. A reminder you set, and a scheduled task that was missed, always shows one. They are shown on your computer only.</p>
 
     <h2>Deleting your data</h2>
     <ul>
@@ -172,6 +172,8 @@ body.doc { font-size: 14px; }
       <li><strong>Side panel, Storage, Notifications</strong>: for the chat panel, saving your settings and chats, and optional notifications.</li>
       <li><strong>Modify network requests (declarativeNetRequest)</strong>: for two things. So AI apps on your own computer, such as Ollama, accept the extension's requests, it removes one header (Origin) from the extension's own requests to localhost. So YouTube's player works when you play the intro video or a YouTube video in the chat, it adds one header (Referer) with the extension's ID to the player the extension's own page opens. It doesn't touch, block or read the requests web pages make.</li>
       <li><strong>Downloads</strong>: to save files you ask the agent to make (for example a table as a CSV) into your Downloads folder, in a "Skydive Agent" folder. They are made in your browser and saved only on your computer.</li>
+      <li><strong>Alarms</strong>: to start a scheduled task or reminder at the time you asked for. Your scheduled tasks and reminders (their text and time) are stored only on your computer, until they're done or you cancel them in <strong>Settings → Scheduled tasks</strong>. A scheduled task then runs like one you type in the chat; a reminder doesn't use the AI.</li>
+      <li><strong>Text-to-speech (tts)</strong>: to speak your reminders aloud. A voice on your computer is used, unless you chose or allowed online voices in <strong>Settings → Read aloud</strong>; then the reminder's text goes to that speech service.</li>
       <li><strong>Unlimited storage</strong>: so long saved chats aren't cut off by the browser's default storage limit. They stay on your computer.</li>
     </ul>
 
